@@ -1,16 +1,13 @@
-## Hi, I'm Charlie! 👋
+## Hi, I'm Charlie 👋
 
-I'm currently an **Engineering Manager** at
-<a href="https://www.shopify.com/">Shopify</a>.
+I'm an **Engineering Manager at Shopify**. I lead the team behind the core workflows millions of merchants use in Shopify Admin.
 
-Feel free to connect:
+Lately, we've been working on [bulk editing with Sidekick](https://www.shopify.com/editions/fall2026#bulk-editing-with-sidekick), a [searchable store audit log](https://www.shopify.com/editions/fall2026#store-audit-log), and redesigned index tables across the admin.
 
-<a href="https://www.linkedin.com/in/charlesdobson/">
-  <img align="left" alt="Charlie's Linkedin" width="20px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://twitter.com/CharlieDobson/">
-  <img align="left" alt="Charlie's X" width="20px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<a href="mailto:charlesdobson92@gmail.com">
-  <img align="left" alt="Charlie's Gmail" width="20px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>
+### From hackathon to launch
+
+[Admin Intents](https://shopify.dev/changelog/blog/introducing-admin-intents-keep-merchants-in-your-app-while-managing-shopify-resources) started as an idea I worked on at an internal hackathon. I led it through launch, and it's the project I'm proudest of.
+
+It lets developers bring Shopify's own editing tools into their apps. For example, a merchant can update a product without leaving the app, and the developer doesn't have to build a product editor from scratch.
+
+I also led the [rewrite of App Bridge](https://shopify.engineering/shopifys-platform-is-the-web-platform), making it easier for developers to build Shopify apps with standard web APIs.
